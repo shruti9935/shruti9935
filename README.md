@@ -26,7 +26,7 @@
 
 I'm a Mechanical Engineering graduate from **IIT Kanpur**, who somehow found herself falling in love with the world of books and AI.
 
-I'm fascinated by how things work — whether it's getting lost in the pages of a good book, discovering a new perspective, or experimenting with AI to see what's possible.
+I'm always drawn to compelling new ideas. Books let me explore the limits of creativity, while AI lets me bring that creativity to life.
 
 You can probably find me in one of two places:
 
